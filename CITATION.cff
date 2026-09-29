@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Datenschutzverletzungen — erkennen, melden, dokumentieren
+message: "If you use this repository, please cite it as part of the SimpleAct AI Governance Framework."
+type: dataset
+authors:
+  - family-names: SimpleAct-Compliance
+repository-code: "https://github.com/SimpleAct-Compliance/simpleact-gdpr-data-breach-management"
+license: MIT
+abstract: "A procedure for personal data breach notification under Articles 33 and 34 GDPR: determining when a breach occurred, when awareness starts the 72-hour clock, how to assess risk against the two separate thresholds, and how to document breaches that were deliberately not reported."
+keywords:
+  - GDPR
+  - data breach
+  - Art. 33
+  - Art. 34
+  - breach notification
+  - 72 hours
+  - supervisory authority
+  - incident response
+  - SimpleAct

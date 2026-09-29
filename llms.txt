@@ -1,0 +1,18 @@
+# SimpleAct — Datenschutzverletzungen: erkennen, melden, dokumentieren
+
+> Verfahren für Meldungen nach Art. 33 DSGVO, Benachrichtigungen nach Art. 34 und die Dokumentationspflicht nach Art. 33 Abs. 5. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland — https://simpleact.de
+
+Kernaussagen: Die 72 Stunden laufen ab **Kenntnis**, nicht ab Aufklärung; Kenntnis liegt vor, sobald hinreichende Sicherheit besteht, dass ein Sicherheitsvorfall zu einer Verletzung geführt hat. Es gibt **zwei** Schwellen — Meldung ab „Risiko", Benachrichtigung erst ab „hohem Risiko". Die Dokumentationspflicht nach Art. 33 Abs. 5 gilt auch für Verletzungen, die bewusst **nicht** gemeldet wurden; die Begründung dafür ist der eigentliche Prüfgegenstand.
+
+## Wissensbasis
+
+- [Erkennen und bewerten](knowledge-base/erkennen-und-bewerten.md): Art. 4 Nr. 12, die drei Schutzziele Vertraulichkeit/Integrität/Verfügbarkeit, Zeitpunkt der Kenntnis und wessen Kenntnis zählt, Risikokriterien, warum Verschlüsselung kein Freibrief ist.
+- [Meldung an die Aufsichtsbehörde](knowledge-base/meldung-art-33.md): die vier Pflichtangaben aus Art. 33 Abs. 3, schrittweise Meldung nach Abs. 4, Zuständigkeit, Frist des Auftragsverarbeiters und was daraus für den AVV folgt.
+- [Benachrichtigung der Betroffenen](knowledge-base/benachrichtigung-art-34.md): hohes Risiko als Schwelle, die drei Ausnahmen nach Abs. 3 einschließlich der öffentlichen Bekanntmachung, Anordnungsbefugnis der Behörde.
+
+## Vorlagen
+
+- [Meldeformular](templates/meldeformular.md) nach Art. 33 Abs. 3, mit Feld für Zeitpunkt der Kenntnis und dessen Begründung
+- [Verletzungsregister](templates/verletzungsregister.md) nach Art. 33 Abs. 5, mit Feld für die Begründung einer unterlassenen Meldung
+
+Keine Rechtsberatung. Stand: September 2026. Lizenz: MIT.
