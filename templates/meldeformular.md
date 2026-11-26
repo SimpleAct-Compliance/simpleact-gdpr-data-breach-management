@@ -1,6 +1,6 @@
 # Vorlage: Meldung einer Verletzung des Schutzes personenbezogener Daten
 
-Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das Formular der Aufsichtsbehörde geöffnet wird — die Feldnamen dort weichen ab, die Inhalte nicht.
+Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das Formular der Aufsichtsbehörde geöffnet wird – die Feldnamen dort weichen ab, die Inhalte nicht.
 
 **Offene Punkte als offen kennzeichnen und nachmelden (Art. 33 Abs. 4). Eine unvollständige fristgerechte Meldung ist besser als eine vollständige verspätete.**
 
@@ -36,7 +36,7 @@ Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das For
 |---|---|
 | Kategorien | z. B. Kunden, Beschäftigte, Bewerber, Patienten |
 | Ungefähre Zahl | ______ (Schätzung zulässig, Unsicherheit angeben) |
-| Schutzbedürftige Gruppen betroffen? | ja / nein — welche: ______ |
+| Schutzbedürftige Gruppen betroffen? | ja / nein – welche: ______ |
 
 ### Betroffene Daten
 
@@ -44,9 +44,9 @@ Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das For
 |---|---|
 | Kategorien von Datensätzen | |
 | Ungefähre Zahl der Datensätze | |
-| Besondere Kategorien (Art. 9)? | ja / nein — welche: ______ |
+| Besondere Kategorien (Art. 9)? | ja / nein – welche: ______ |
 | Daten zu Straftaten (Art. 10)? | ja / nein |
-| Waren die Daten verschlüsselt? | ja / nein / teilweise — Verfahren: ______ |
+| Waren die Daten verschlüsselt? | ja / nein / teilweise – Verfahren: ______ |
 | War der Schlüssel mitbetroffen? | ja / nein / unbekannt |
 
 ## 2. Anlaufstelle (Art. 33 Abs. 3 lit. b)
@@ -75,7 +75,7 @@ Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das For
 |---|---|
 | Risikoeinstufung | kein Risiko / Risiko / **hohes** Risiko |
 | Begründung der Einstufung | |
-| Folgt daraus eine Benachrichtigung nach Art. 34? | ja / nein — Begründung: ______ |
+| Folgt daraus eine Benachrichtigung nach Art. 34? | ja / nein – Begründung: ______ |
 
 ## 4. Maßnahmen (Art. 33 Abs. 3 lit. d)
 
@@ -101,12 +101,12 @@ Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das For
 
 | Feld | Eintrag |
 |---|---|
-| War ein Auftragsverarbeiter beteiligt? | ja / nein — wer: ______ |
+| War ein Auftragsverarbeiter beteiligt? | ja / nein – wer: ______ |
 | Wann hat er gemeldet? | |
-| Gemeinsame Verantwortlichkeit (Art. 26)? | ja / nein — wer meldet: ______ |
+| Gemeinsame Verantwortlichkeit (Art. 26)? | ja / nein – wer meldet: ______ |
 | Weitere Verantwortliche betroffen? | ja / nein |
 | Strafanzeige gestellt? | ja / nein |
-| Meldung nach anderen Regelwerken erforderlich? | z. B. NIS2, AI Act, aufsichtsrechtlich — siehe Vorfallverfahren |
+| Meldung nach anderen Regelwerken erforderlich? | z. B. NIS2, AI Act, aufsichtsrechtlich – siehe Vorfallverfahren |
 
 ## 6. Freigabe
 
@@ -120,4 +120,4 @@ Gegliedert nach Art. 33 Abs. 3 DSGVO. Zum Vorbereiten der Meldung, bevor das For
 
 ---
 
-MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand September 2026
+MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand November 2026

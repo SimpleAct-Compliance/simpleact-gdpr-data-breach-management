@@ -1,6 +1,6 @@
 # Vorlage: Verletzungsregister
 
-Für die Dokumentationspflicht nach **Art. 33 Abs. 5 DSGVO**. Sie gilt für **jede** Verletzung — auch für die, die nicht gemeldet wurde. Zweck ist ausdrücklich, der Aufsichtsbehörde die Überprüfung zu ermöglichen.
+Für die Dokumentationspflicht nach **Art. 33 Abs. 5 DSGVO**. Sie gilt für **jede** Verletzung – auch für die, die nicht gemeldet wurde. Zweck ist ausdrücklich, der Aufsichtsbehörde die Überprüfung zu ermöglichen.
 
 Der häufigste Fehler ist, nur die gemeldeten Fälle zu führen. Damit fehlt genau der Teil, den eine Prüfung sehen will: die Entscheidungen gegen eine Meldung und ihre Begründung.
 
@@ -40,7 +40,7 @@ Der häufigste Fehler ist, nur die gemeldeten Fälle zu führen. Damit fehlt gen
 | Kategorien betroffener Personen, ungefähre Zahl | |
 | Kategorien betroffener Daten, ungefähre Zahl | |
 | Besondere Kategorien betroffen? | ja / nein |
-| Auftragsverarbeiter beteiligt? | ja / nein — wer, wann gemeldet |
+| Auftragsverarbeiter beteiligt? | ja / nein – wer, wann gemeldet |
 
 ### Bewertung (Art. 33 Abs. 5: „Auswirkungen")
 
@@ -56,10 +56,10 @@ Der häufigste Fehler ist, nur die gemeldeten Fälle zu führen. Damit fehlt gen
 | Feld | Eintrag |
 |---|---|
 | Meldung nach Art. 33? | ja / **nein** |
-| Falls nein: **Begründung** | *Warum voraussichtlich kein Risiko besteht — dieser Eintrag ist der eigentliche Zweck des Registers* |
+| Falls nein: **Begründung** | *Warum voraussichtlich kein Risiko besteht – dieser Eintrag ist der eigentliche Zweck des Registers* |
 | Falls ja: gemeldet am, Aktenzeichen | |
 | Nachmeldungen | Datum / Inhalt |
-| Innerhalb 72 Stunden? | ja / nein — Begründung der Verzögerung |
+| Innerhalb 72 Stunden? | ja / nein – Begründung der Verzögerung |
 
 ### Entscheidung über die Benachrichtigung
 
@@ -81,7 +81,7 @@ Der häufigste Fehler ist, nur die gemeldeten Fälle zu führen. Damit fehlt gen
 | Feld | Eintrag |
 |---|---|
 | Ursache behoben? | ja / nein / teilweise |
-| Sind andere Verarbeitungen gleichartig gefährdet? | ja / nein — welche |
+| Sind andere Verarbeitungen gleichartig gefährdet? | ja / nein – welche |
 | Folgen für das Verarbeitungsverzeichnis | |
 | Folgen für die technischen und organisatorischen Maßnahmen | |
 | Neue oder geänderte Folgenabschätzung nötig? | ja / nein |
@@ -97,4 +97,4 @@ Der Eintrag selbst enthält personenbezogene Daten und unterliegt derselben Date
 
 ---
 
-MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand September 2026
+MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand November 2026
